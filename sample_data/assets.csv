@@ -1,0 +1,41 @@
+Asset,Type,Site,Critical,Logs
+dc-mad-01,Domain controller,Madrid,yes,yes
+dc-mad-02,Domain controller,Madrid,yes,yes
+dc-val-01,Domain controller,Valencia,yes,yes
+dc-val-02,Domain controller,Valencia,yes,yes
+dc-zgz-01,Domain controller,Zaragoza,yes,yes
+fs-mad-01,Windows Server,Madrid,no,yes
+fs-val-01,Windows Server,Valencia,no,yes
+erp-mad-01,Windows Server,Madrid,yes,yes
+erp-mad-02,Windows Server,Madrid,yes,yes
+rds-mad-01,Windows Server,Madrid,no,yes
+rds-mad-02,Windows Server,Madrid,no,yes
+app-mad-01,Windows Server,Madrid,no,yes
+app-mad-02,Windows Server,Madrid,no,yes
+app-mad-03,Windows Server,Madrid,no,yes
+prn-val-01,Windows Server,Valencia,no,yes
+fw-mad-01,Firewall,Madrid,yes,yes
+fw-mad-02,Firewall,Madrid,yes,yes
+sw-mad-core-01,Switch,Madrid,no,yes
+sw-mad-core-02,Switch,Madrid,no,yes
+sw-mad-acc-01,Switch,Madrid,no,yes
+sw-mad-acc-02,Switch,Madrid,no,yes
+proxy-mad-01,Proxy,Madrid,no,yes
+vpn-mad-01,VPN,Madrid,yes,yes
+lnx-mad-web-01,Linux,Madrid,no,yes
+lnx-mad-web-02,Linux,Madrid,no,yes
+lnx-mad-web-03,Linux,Madrid,no,yes
+lnx-mad-api-01,Linux,Madrid,no,yes
+db-mad-01,Database,Madrid,yes,yes
+db-mad-02,Database,Madrid,no,yes
+tms-mad-01,Application,Madrid,no,yes
+fw-val-01,Firewall,Valencia,yes,yes
+sw-val-01,Switch,Valencia,no,yes
+wms-val-01,Application,Valencia,no,yes
+fw-zgz-01,Firewall,Zaragoza,yes,yes
+sw-zgz-01,Switch,Zaragoza,no,yes
+wms-zgz-01,Application,Zaragoza,no,yes
+fw-sev-01,Firewall,Sevilla,yes,yes
+sw-sev-01,Switch,Sevilla,no,yes
+bkp-mad-01,Backup server,Madrid,no,yes
+prn-zgz-01,Printer,Zaragoza,no,no

@@ -1,0 +1,31 @@
+{
+  "organisation": "Fabrikam Logistics",
+  "review": "2026-12-10 09:00:00",
+  "silence_min": 60.0,
+  "silence_by_type": {
+    "Domain controller": 30,
+    "Firewall": 15,
+    "Identity": 60,
+    "EDR": 60,
+    "Cloud": 120,
+    "Email": 120
+  },
+  "collector_stale_min": 30.0,
+  "baseline_days": 7,
+  "recent_days": 2,
+  "drop_pct": 50.0,
+  "spike_x": 3.0,
+  "parse_amber_pct": 5.0,
+  "parse_red_pct": 20.0,
+  "lag_amber_min": 15.0,
+  "lag_red_min": 60.0,
+  "skew_min": 5.0,
+  "score_amber": 95.0,
+  "score_red": 90.0,
+  "previous_score": 81.8,
+  "owners": {
+    "soc": "SOC lead",
+    "siem": "SIEM engineering",
+    "infra": "Infrastructure team"
+  }
+}

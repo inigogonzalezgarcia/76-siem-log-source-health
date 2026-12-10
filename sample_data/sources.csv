@@ -1,0 +1,45 @@
+Source,SIEM,Type,Asset,Site,Collector,Critical,Table,LastEvent,Owner
+Entra ID sign-ins,Sentinel,Identity,,Cloud,,yes,SigninLogs,2026-12-10 08:54,Identity team
+Entra ID audit,Sentinel,Identity,,Cloud,,yes,AuditLogs,2026-12-10 08:56,Identity team
+Microsoft 365 audit,Sentinel,Cloud,,Cloud,,no,OfficeActivity,2026-12-10 08:54,Microsoft 365 team
+Defender for Endpoint,Sentinel,EDR,,Cloud,,yes,DeviceEvents,2026-12-10 08:57,Security engineering
+Defender for Office 365,Sentinel,Email,,Cloud,,no,EmailEvents,2026-12-10 08:54,Security engineering
+Azure activity,Sentinel,Cloud,,Cloud,,yes,AzureActivity,2026-12-10 08:53,Cloud team
+AWS CloudTrail,Sentinel,Cloud,,Cloud,,yes,AWSCloudTrail,2026-12-10 07:28,Cloud team
+Key Vault diagnostics,Sentinel,Cloud,,Cloud,,no,AzureDiagnostics,2026-12-10 08:54,Cloud team
+dc-mad-01,Sentinel,Domain controller,dc-mad-01,Madrid,,yes,SecurityEvent,2026-12-10 08:58,
+dc-mad-02,Sentinel,Domain controller,dc-mad-02,Madrid,,yes,SecurityEvent,2026-12-10 08:57,
+dc-val-01,Sentinel,Domain controller,dc-val-01,Valencia,,yes,SecurityEvent,2026-12-05 02:14,
+dc-val-02,Sentinel,Domain controller,dc-val-02,Valencia,,yes,SecurityEvent,2026-12-05 02:14,
+dc-zgz-01,Sentinel,Domain controller,dc-zgz-01,Zaragoza,,yes,SecurityEvent,2026-12-10 08:57,
+fs-mad-01,Sentinel,Windows Server,fs-mad-01,Madrid,,no,SecurityEvent,2026-12-10 08:57,
+fs-val-01,Sentinel,Windows Server,fs-val-01,Valencia,,no,SecurityEvent,2026-12-10 08:57,
+erp-mad-01,Sentinel,Windows Server,erp-mad-01,Madrid,,yes,SecurityEvent,2026-12-10 08:59,
+erp-mad-02,Sentinel,Windows Server,erp-mad-02,Madrid,,yes,SecurityEvent,2026-12-10 08:58,
+rds-mad-01,Sentinel,Windows Server,rds-mad-01,Madrid,,no,SecurityEvent,2026-12-10 08:58,
+rds-mad-02,Sentinel,Windows Server,rds-mad-02,Madrid,,no,SecurityEvent,2026-12-10 08:59,
+app-mad-01,Sentinel,Windows Server,app-mad-01,Madrid,,no,SecurityEvent,2026-12-10 08:59,
+app-mad-02,Sentinel,Windows Server,app-mad-02,Madrid,,no,SecurityEvent,2026-12-10 08:59,
+app-mad-03,Sentinel,Windows Server,app-mad-03,Madrid,,no,SecurityEvent,2026-12-10 08:59,
+prn-val-01,Sentinel,Windows Server,prn-val-01,Valencia,,no,SecurityEvent,2026-12-07 18:20,
+fw-mad-01,Splunk,Firewall,fw-mad-01,Madrid,hf-mad-01,yes,fortigate_traffic,2026-12-10 08:57,Network team
+fw-mad-02,Splunk,Firewall,fw-mad-02,Madrid,hf-mad-02,yes,fortigate_traffic,2026-12-10 08:57,Network team
+sw-mad-core-01,Splunk,Switch,sw-mad-core-01,Madrid,hf-mad-01,no,cisco:ios,2026-12-10 08:57,Network team
+sw-mad-core-02,Splunk,Switch,sw-mad-core-02,Madrid,hf-mad-02,no,cisco:ios,2026-12-10 08:57,Network team
+sw-mad-acc-01,Splunk,Switch,sw-mad-acc-01,Madrid,hf-mad-01,no,cisco:ios,2026-12-10 08:59,Network team
+sw-mad-acc-02,Splunk,Switch,sw-mad-acc-02,Madrid,hf-mad-02,no,cisco:ios,2026-12-10 08:57,Network team
+proxy-mad-01,Splunk,Proxy,proxy-mad-01,Madrid,hf-mad-01,no,squid:access,2026-12-10 08:58,Network team
+vpn-mad-01,Splunk,VPN,vpn-mad-01,Madrid,hf-mad-02,yes,fortigate_event,2026-12-10 08:58,Network team
+lnx-mad-web-01,Splunk,Linux,lnx-mad-web-01,Madrid,hf-mad-01,no,linux_secure,2026-12-10 08:57,Platform team
+lnx-mad-web-02,Splunk,Linux,lnx-mad-web-02,Madrid,hf-mad-01,no,linux_secure,2026-12-10 08:58,Platform team
+lnx-mad-web-03,Splunk,Linux,lnx-mad-web-03,Madrid,hf-mad-02,no,linux_secure,2026-12-10 08:59,Platform team
+lnx-mad-api-01,Splunk,Linux,lnx-mad-api-01,Madrid,hf-mad-02,no,linux_secure,2026-12-10 08:56,Platform team
+db-mad-01,Splunk,Database,db-mad-01,Madrid,hf-mad-01,yes,mysql:audit,2026-12-10 08:59,Platform team
+db-mad-02,Splunk,Database,db-mad-02,Madrid,hf-mad-02,no,mysql:audit,2026-12-10 08:59,Platform team
+tms-mad-01,Splunk,Application,tms-mad-01,Madrid,hf-mad-02,no,tms:app,2026-12-10 08:59,Applications team
+fw-val-01,Splunk,Firewall,fw-val-01,Valencia,hf-val-01,yes,fortigate_traffic,2026-12-10 08:59,Network team
+sw-val-01,Splunk,Switch,sw-val-01,Valencia,hf-val-01,no,cisco:ios,2026-12-10 08:57,Network team
+wms-val-01,Splunk,Application,wms-val-01,Valencia,hf-val-01,no,wms:app,2026-12-10 08:59,Applications team
+fw-zgz-01,Splunk,Firewall,fw-zgz-01,Zaragoza,hf-zgz-01,yes,fortigate_traffic,2026-12-08 23:40,Network team
+sw-zgz-01,Splunk,Switch,sw-zgz-01,Zaragoza,hf-zgz-01,no,cisco:ios,2026-12-08 23:39,Network team
+wms-zgz-01,Splunk,Application,wms-zgz-01,Zaragoza,hf-zgz-01,no,wms:app,2026-12-08 23:40,Applications team

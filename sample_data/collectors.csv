@@ -1,0 +1,5 @@
+Collector,SIEM,Site,LastHeartbeat,Version
+hf-mad-01,Splunk,Madrid,2026-12-10 08:59,9.4.1
+hf-mad-02,Splunk,Madrid,2026-12-10 08:58,9.4.1
+hf-val-01,Splunk,Valencia,2026-12-10 08:59,9.4.1
+hf-zgz-01,Splunk,Zaragoza,2026-12-08 23:41,9.2.3
